@@ -3,7 +3,7 @@ const db = mysql.createConnection({
     host: 'localhost',
     user:'root',
     password: '',
-    database:'',
+    database:'biblioteca',
 })
 db.connect((err)=>{
     if(err){
