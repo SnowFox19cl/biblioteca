@@ -1,0 +1,14 @@
+body{
+    background-color: aqua;
+    color: black;
+    font-style: italic;
+    text-align: center;
+}
+input{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: content-box;
+}
+button{
+    background-color: brown;
+    color: black;
+}
